@@ -1,3 +1,9 @@
+MEMBERS:
+
+FLORES YL JOHN 
+CARL FAMOSO 
+DALIVA MIKE ANDREW 
+
 # ExploreKabankalan — Kabankalan City
 
 A Django web system for exploring **Kabankalan City, Negros Occidental**: a
